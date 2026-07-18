@@ -1,0 +1,233 @@
+@import "tailwindcss";
+
+:root {
+  --background: oklch(0.97 0.005 265);
+  --foreground: oklch(0.2 0.03 265);
+  --primary: oklch(0.55 0.18 265);
+  --muted-foreground: oklch(0.48 0.03 265);
+  --border: oklch(0.86 0.02 265);
+  --ring: oklch(0.55 0.18 265);
+  --ember: oklch(0.62 0.2 265);
+  --coral: oklch(0.62 0.2 265);
+  --acid: oklch(0.78 0.12 230);
+  --sun: oklch(0.82 0.14 85);
+  --ink: oklch(0.16 0.03 265);
+  --mist: oklch(0.94 0.01 265);
+  --hero-background: oklch(0.14 0.04 265);
+  --hero-foreground: oklch(0.98 0.01 265);
+
+  --section-skills-bg: oklch(0.2 0.05 265);
+  --section-skills-text: oklch(0.97 0.01 265);
+  --section-skills-accent: oklch(0.74 0.14 230);
+  --section-skills-muted: oklch(0.78 0.04 265);
+
+  --section-projects-bg: oklch(0.985 0.006 265);
+  --section-projects-text: oklch(0.2 0.04 265);
+  --section-projects-accent: oklch(0.52 0.2 265);
+  --section-projects-muted: oklch(0.46 0.04 265);
+
+  --section-awards-bg: oklch(0.24 0.07 285);
+  --section-awards-text: oklch(0.97 0.02 285);
+  --section-awards-accent: oklch(0.8 0.14 85);
+  --section-awards-muted: oklch(0.78 0.04 285);
+
+  --section-leadership-bg: oklch(0.95 0.02 265);
+  --section-leadership-text: oklch(0.22 0.04 265);
+  --section-leadership-accent: oklch(0.52 0.2 265);
+  --section-leadership-muted: oklch(0.45 0.04 265);
+
+  --section-education-bg: oklch(0.17 0.04 265);
+  --section-education-text: oklch(0.96 0.01 265);
+  --section-education-accent: oklch(0.74 0.14 230);
+  --section-education-muted: oklch(0.74 0.03 265);
+
+  --section-contact-bg: oklch(0.52 0.2 265);
+  --section-contact-text: oklch(0.99 0.01 265);
+  --section-contact-accent: oklch(0.82 0.14 85);
+}
+
+.dark {
+  --background: oklch(0.15 0.03 265);
+  --foreground: oklch(0.95 0.01 265);
+  --primary: oklch(0.68 0.16 265);
+  --muted-foreground: oklch(0.72 0.03 265);
+  --border: oklch(0.32 0.04 265);
+  --ring: oklch(0.68 0.16 265);
+  --mist: oklch(0.22 0.04 265);
+  --hero-background: oklch(0.11 0.04 265);
+  --hero-foreground: oklch(0.98 0.01 265);
+
+  --section-skills-bg: oklch(0.14 0.05 265);
+  --section-skills-text: oklch(0.96 0.01 265);
+  --section-skills-accent: oklch(0.76 0.14 230);
+  --section-skills-muted: oklch(0.72 0.04 265);
+
+  --section-projects-bg: oklch(0.18 0.03 265);
+  --section-projects-text: oklch(0.96 0.01 265);
+  --section-projects-accent: oklch(0.72 0.16 265);
+  --section-projects-muted: oklch(0.72 0.03 265);
+
+  --section-awards-bg: oklch(0.2 0.07 285);
+  --section-awards-text: oklch(0.96 0.02 285);
+  --section-awards-accent: oklch(0.82 0.14 85);
+  --section-awards-muted: oklch(0.74 0.04 285);
+
+  --section-leadership-bg: oklch(0.19 0.03 265);
+  --section-leadership-text: oklch(0.95 0.01 265);
+  --section-leadership-accent: oklch(0.72 0.16 265);
+  --section-leadership-muted: oklch(0.72 0.03 265);
+
+  --section-education-bg: oklch(0.12 0.04 265);
+  --section-education-text: oklch(0.96 0.01 265);
+  --section-education-accent: oklch(0.76 0.14 230);
+  --section-education-muted: oklch(0.72 0.03 265);
+
+  --section-contact-bg: oklch(0.42 0.18 265);
+  --section-contact-text: oklch(0.99 0.01 265);
+  --section-contact-accent: oklch(0.84 0.14 85);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-ember: var(--ember);
+  --color-coral: var(--coral);
+  --color-acid: var(--acid);
+  --color-sun: var(--sun);
+  --color-ink: var(--ink);
+  --color-mist: var(--mist);
+  --color-hero-background: var(--hero-background);
+  --color-hero-foreground: var(--hero-foreground);
+  --color-section-skills-bg: var(--section-skills-bg);
+  --color-section-skills-text: var(--section-skills-text);
+  --color-section-skills-accent: var(--section-skills-accent);
+  --color-section-skills-muted: var(--section-skills-muted);
+  --color-section-projects-bg: var(--section-projects-bg);
+  --color-section-projects-text: var(--section-projects-text);
+  --color-section-projects-accent: var(--section-projects-accent);
+  --color-section-projects-muted: var(--section-projects-muted);
+  --color-section-awards-bg: var(--section-awards-bg);
+  --color-section-awards-text: var(--section-awards-text);
+  --color-section-awards-accent: var(--section-awards-accent);
+  --color-section-awards-muted: var(--section-awards-muted);
+  --color-section-leadership-bg: var(--section-leadership-bg);
+  --color-section-leadership-text: var(--section-leadership-text);
+  --color-section-leadership-accent: var(--section-leadership-accent);
+  --color-section-leadership-muted: var(--section-leadership-muted);
+  --color-section-education-bg: var(--section-education-bg);
+  --color-section-education-text: var(--section-education-text);
+  --color-section-education-accent: var(--section-education-accent);
+  --color-section-education-muted: var(--section-education-muted);
+  --color-section-contact-bg: var(--section-contact-bg);
+  --color-section-contact-text: var(--section-contact-text);
+  --color-section-contact-accent: var(--section-contact-accent);
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background font-sans text-foreground overflow-x-clip;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  ::selection {
+    color: var(--ink);
+    background-color: var(--sun);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.bg-coral::selection,
+.bg-coral ::selection {
+  color: var(--coral);
+  background-color: var(--ink);
+}
+
+.bg-ember::selection,
+.bg-ember ::selection {
+  color: var(--ember);
+  background-color: var(--ink);
+}
+
+.bg-acid::selection,
+.bg-acid ::selection {
+  color: var(--acid);
+  background-color: var(--ink);
+}
+
+.bg-ink::selection,
+.bg-ink ::selection,
+.bg-foreground::selection,
+.bg-foreground ::selection {
+  color: var(--ink);
+  background-color: var(--sun);
+}
+
+.hero-scrim {
+  background:
+    linear-gradient(90deg, rgb(15 23 42 / 0.82) 0%, rgb(15 23 42 / 0.42) 52%, transparent 100%),
+    linear-gradient(0deg, rgb(15 23 42 / 0.55) 0%, transparent 45%);
+}
+
+.dark .hero-scrim {
+  background:
+    linear-gradient(90deg, rgb(8 12 24 / 0.92) 0%, rgb(8 12 24 / 0.56) 52%, rgb(8 12 24 / 0.18) 100%),
+    linear-gradient(0deg, rgb(8 12 24 / 0.78) 0%, transparent 45%);
+}
+
+@media (max-width: 767px) {
+  .hero-scrim {
+    background: linear-gradient(0deg, rgb(15 23 42 / 0.78) 0%, rgb(15 23 42 / 0.22) 100%);
+  }
+
+  .dark .hero-scrim {
+    background: linear-gradient(0deg, rgb(8 12 24 / 0.88) 0%, rgb(8 12 24 / 0.34) 100%);
+  }
+}
+
+.portrait-reveal {
+  --reveal-x: 50%;
+  --reveal-y: 50%;
+  --reveal-opacity: 0;
+}
+
+.portrait-reveal-color {
+  opacity: var(--reveal-opacity);
+  filter: saturate(1.08) contrast(1.02);
+  mask-image: radial-gradient(
+    circle clamp(4.5rem, 9vw, 7rem) at var(--reveal-x) var(--reveal-y),
+    black 25%,
+    rgb(0 0 0 / 0.9) 55%,
+    transparent 100%
+  );
+  transition: opacity 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@utility font-display {
+  font-family: "Sora", "Plus Jakarta Sans", system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+@utility section-surface {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
